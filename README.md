@@ -75,6 +75,23 @@ class Abdallah extends FlutterDeveloper {
 
 ## 🚀 Featured Projects
 
+### 🦅 [Hawkeye Jobs](https://github.com/Abdallahabusnineh/hawkeye-jobs) — *Open Source Desktop App · macOS, Windows & Linux*
+
+> A free, open-source job finder for **LinkedIn, Indeed, Bayt, NaukriGulf & Google Jobs** — runs entirely on your computer. No server, no account. Arabic & English.
+
+[![Download](https://img.shields.io/badge/Download-Hawkeye_Jobs-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdallahabusnineh.github.io/hawkeye-jobs/)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9PB9XTPR0XH4)
+[![Release](https://img.shields.io/github/v/release/Abdallahabusnineh/hawkeye-jobs?style=for-the-badge&color=16A34A)](https://github.com/Abdallahabusnineh/hawkeye-jobs/releases/latest)
+[![Stars](https://img.shields.io/github/stars/Abdallahabusnineh/hawkeye-jobs?style=for-the-badge&color=yellow)](https://github.com/Abdallahabusnineh/hawkeye-jobs/stargazers)
+
+- 🔎 Five job sources in one list — and only **new** jobs, never the same posting twice
+- ⏰ Searches automatically in the background with desktop notifications
+- 🔒 Private by design: everything stays on your machine, never logs in with your accounts
+- 📦 Signed builds for macOS, Windows (Microsoft Store) and Linux, shipped via GitHub Actions
+- 🛠️ Python · FastAPI · Alpine.js · Selenium · SQLite · PyInstaller
+
+---
+
 ### 📦 [`flutter_flavor_manager`](https://github.com/Abdallahabusnineh/flutter_flavor_manager) — *Open Source · Published on pub.dev*
 
 > A comprehensive CLI tool for setting up and managing flavors (environments) in Flutter projects for both **Android & iOS**.
@@ -89,29 +106,46 @@ class Abdallah extends FlutterDeveloper {
 
 ---
 
+### 🧩 [`swagger-reader-mcp`](https://github.com/Abdallahabusnineh/swagger-reader-mcp) — *Open Source · Published on npm*
+
+> A read-only MCP server that lets AI coding agents search live **Swagger 2 / OpenAPI 3** docs — endpoints, schemas and fields — without pasting API docs into every prompt.
+
+[![npm](https://img.shields.io/npm/v/swagger-reader-mcp?style=for-the-badge&logo=npm&color=CB3837)](https://www.npmjs.com/package/swagger-reader-mcp)
+[![Stars](https://img.shields.io/github/stars/Abdallahabusnineh/swagger-reader-mcp?style=for-the-badge&color=yellow)](https://github.com/Abdallahabusnineh/swagger-reader-mcp/stargazers)
+
+---
+
+### 🏗️ [`flutter_feature_maker`](https://github.com/Abdallahabusnineh/flutter_feature_maker) — *Open Source · Published on pub.dev*
+
+> A CLI that generates Flutter feature structures from Clean, MVC or MVVM templates, with starter code for **BLoC, Cubit, Provider, Riverpod or GetX**.
+
+[![pub.dev](https://img.shields.io/pub/v/flutter_feature_maker?style=for-the-badge&logo=dart&color=0175C2)](https://pub.dev/packages/flutter_feature_maker)
+
+---
+
+### 🗂️ [JobDrop Tracker](https://github.com/Abdallahabusnineh/jobdrop-tracker) — *Web App · [Live demo](https://abdallahabusnineh.github.io/jobdrop-tracker/)*
+
+> A tiny, private job-application tracker that runs entirely in the browser — drop in a spreadsheet and track every application. No backend, no signup.
+
+---
+
 ### 🚌 [TransJO](https://github.com/Abdallahabusnineh/TransJO) + [TransJO Bus Driver](https://github.com/Abdallahabusnineh/TranJO-bus_driver) — *Public Transit App · Jordan*
 
 > A real-world Jordanian public bus transit system — two connected Flutter apps (rider + driver).
 
 - 📍 Rider app: real-time bus tracking & route planning across Jordanian cities
 - 🚍 Driver app: live location sharing, trip management & passenger updates
-- 🔗 Two apps, one ecosystem — built and maintained as a complete system
 
 ---
 
-### 🏦 [Bank Design — Flutter Web](https://github.com/Abdallahabusnineh/bank_deisgn_flutterwebsite) — *Flutter Web · UI/UX*
+<details>
+<summary><b>More projects</b></summary>
 
-> A polished mobile banking UI built with Flutter Web — showcasing responsive design and banking-grade UI patterns.
+- 🏦 [Bank Design — Flutter Web](https://github.com/Abdallahabusnineh/bank_deisgn_flutterwebsite) — a polished, responsive banking UI built with Flutter Web
+- 🎬 [Movie App](https://github.com/Abdallahabusnineh/Movie-App) — movie browser with REST API integration, search and clean architecture
+- 🖥️ [Admin Dashboard](https://github.com/Abdallahabusnineh/admin_dashboard_responsive_ui) — fully responsive admin dashboard UI built with Flutter Web
 
-- 💳 Clean, production-grade banking interface
-- 🌐 Built with Flutter Web — demonstrates cross-platform expertise beyond mobile
-
----
-
-### 🎬 [Movie App](https://github.com/Abdallahabusnineh/Movie-App) · 🖥️ [Admin Dashboard](https://github.com/Abdallahabusnineh/admin_dashboard_responsive_ui)
-
-- 🎬 Movie browser with REST API integration, search, and clean architecture patterns
-- 🖥️ Fully responsive admin dashboard UI built with Flutter Web
+</details>
 
 ---
 
