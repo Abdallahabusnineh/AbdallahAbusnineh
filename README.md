@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=02569B&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Abdallah+Abu+Snineh;Flutter+Developer;Clean+Architecture+%26+Fintech+Platforms)
+![header](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=02569B&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Abdallah+Abu+Snineh;Mobile+Developer+%C2%B7+Flutter;Fintech+%C2%B7+SaaS+%C2%B7+Booking+Platforms)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdallah-abu-snineh-74a7bb223/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdallahabusnineh)
@@ -16,14 +16,14 @@
 
 <img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Mobile Software Engineer based in **Amman, Jordan** 🇯🇴 with hands-on experience delivering production mobile apps across **banking**, **fintech**, **EV charging**, and **SaaS** domains.
+Mobile Software Engineer based in **Amman, Jordan** 🇯🇴 with 2+ years of experience building and maintaining production Flutter apps across **fintech**, **SaaS**, and **consumer booking** platforms — on both **iOS** and **Android**.
 
-I don't just write features — I architect systems. I've migrated live banking apps to Clean Architecture, built internal CLI tooling, set up CI/CD pipelines with Fastlane, published open-source packages on pub.dev, and served as the **sole Flutter developer** on a full SaaS product from design to deployment.
+I don't just write features — I architect systems. I've led a Clean Architecture migration on a live banking app, built a versioned monorepo of reusable Flutter packages, wired native SDKs through Platform Channels, set up CI/CD with Fastlane, GitHub Actions and GitLab, published open-source tools on pub.dev and npm, and served as the **sole Flutter developer** on a full SaaS product from design to release.
 
 ```dart
 class Abdallah extends FlutterDeveloper {
-  final focus    = ['Clean Architecture', 'BLoC', 'Scalable Mobile Apps'];
-  final current  = 'Building white-label banking platform @ Futeric';
+  final focus    = ['Clean Architecture', 'Native Integrations', 'Mobile CI/CD'];
+  final current  = 'Building booking & travel apps @ Wafy';
   final openTo   = ['Collaborations', 'Open Source', 'Interesting Problems', 'Freelance', 'Part/Full-time Jobs'];
 }
 ```
@@ -32,44 +32,66 @@ class Abdallah extends FlutterDeveloper {
 
 ## 💼 Professional Experience
 
-### 🏦 Futeric — Flutter Developer *(Dec 2024 – Present · Full-time)*
+### ✈️ Wafy — Mobile Developer *(Aug 2026 – Present · Remote)*
 
-> Mobile banking platform powering multi-bank deployments across the region.
+> Flutter apps for a consumer booking & travel ecosystem across iOS and Android.
 
-- 🔄 **Led full migration** of a mobile banking app to **Clean Architecture**, refactoring state management from Provider → **BLoC**
-- 🚀 **Introduced CI/CD** using **Fastlane** with multi-environment flavors: `dev` / `UAT` / `prod`
-- 🛠️ **Built internal CLI tooling** and automation scripts to standardize feature scaffolding and **Freezed** model generation
-- 🏷️ Contributed to a **white-label banking platform** supporting dynamic multi-bank configuration
-- ⚡ Enhanced an **EV charging application** — added new features and stabilized async/API flows
-- 🔍 Identified and resolved **memory leaks** using Flutter DevTools, improving runtime stability
+- 🔌 Implemented **native SDK integrations** using **Platform Channels**, managing native dependencies, build configurations and cross-platform compatibility
+- 🔗 Implemented **deep linking** and **deferred deep linking** for campaign attribution and third-party integrations
+- 📊 Integrated **Firebase Analytics (GA4)**, **Meta**, **TikTok** and **MoEngage** for event tracking, user identification, push notifications and customer engagement
+- 🧩 Developed **shared Flutter components and packages** for reusable functionality across applications
+- 🚀 Contributed to **GitLab CI/CD** setup, build environments and mobile release workflows
+- 🐞 Investigated and resolved production issues involving native frameworks, SDK compatibility, iOS linking and app stability
 
-`Flutter` `BLoC` `Clean Architecture` `Fastlane` `Freezed` `CI/CD` `White-label` `Flutter DevTools`
+`Flutter` `Platform Channels` `Deep Linking` `GA4` `MoEngage` `GitLab CI/CD` `iOS` `Android`
 
 ---
 
-### 💸 sp-apps — Flutter Developer *(Oct 2024 – Dec 2024 · Part-time)*
+### 🏦 Futeric — Mobile Developer *(Dec 2024 – Sep 2026 · On-site)*
 
-> Financial logistics platform for field cash operations.
+> Fintech, white-label banking and EV charging apps · BinDowal Bank (live on the App Store)
 
-- 🧾 Maintained and stabilized a **Cash Van** financial logistics application in production
-- 🐛 Resolved critical **API and data synchronization** issues affecting field operations
-- 📱 Contributed to building a new mobile application using **MVC + Riverpod**
-- 🤝 Collaborated with backend and UI/UX teams following **Agile** practices
+- 🔄 **Led the migration** of a production fintech app to **Clean Architecture**, refactoring legacy state management from Provider → **BLoC**
+- 📦 Built and maintained a **versioned monorepo of reusable Flutter packages** consumed across projects through Git dependencies and version tags
+- 🛠️ Developed **internal CLI tooling and code generation** to standardize feature structure and **Freezed** model conventions
+- 🚀 Implemented **Fastlane** and **GitHub Actions** CI/CD pipelines with `dev` / `UAT` / `prod` flavors, reducing manual release steps
+- 🔍 Identified and resolved **memory leaks and performance bottlenecks** using Flutter DevTools
+- 🏷️ Contributed to a **white-label banking platform** supporting multi-bank deployments and environment-based configuration
+- ⚡ Improved async flows, API reliability and runtime stability in an **EV charging app**; collaborated through code reviews and Agile workflows
+
+`Flutter` `BLoC` `Clean Architecture` `Monorepo` `Fastlane` `GitHub Actions` `Freezed` `Flutter DevTools`
+
+---
+
+### 🛠️ sp-apps — Mobile Developer Intern *(Oct 2024 – Dec 2024 · On-site)*
+
+> Steady OMS (CMMS) and field-operations apps.
+
+- 📱 Contributed to building **Steady OMS**, a production operations & maintenance management app (**CMMS**) live on the App Store, using **Flutter + Riverpod + MVC**
+- 🧾 Maintained and stabilized a **Cash Van** field logistics app, resolving API handling issues in production
+- 🤝 Collaborated with backend engineers, UI/UX designers and QA teams in **Agile** workflows
 
 `Flutter` `Riverpod` `MVC` `REST APIs` `Agile`
 
 ---
 
-### 🥋 Quadra Technologies — Flutter Developer *(Feb 2024 – Dec 2024 · Remote)*
+### 🥋 Quadra Technologies — Mobile Developer *(Feb 2024 – Oct 2024 · Remote · Freelance)*
 
-> SaaS mobile platform for Taekwondo club management across multiple countries.
+> Multi-tenant SaaS mobile platform for Taekwondo clubs.
 
-- 🏗️ Designed and built a complete **SaaS mobile platform** using **Clean Architecture + BLoC** — as the **sole Flutter developer**
-- 🌍 Implemented **multi-tenant**, **multi-currency**, and **multi-zone** support
-- 🎨 Designed the **complete UI/UX** and managed the full mobile lifecycle from zero to production
-- 📋 Managed QA and Agile tracking via **Azure DevOps** — defined Epics, Features, User Stories, Bugs & Tasks
+- 🏗️ Built the platform from scratch using **Clean Architecture + BLoC** as the **sole mobile developer**
+- 🌍 Implemented **multi-tenant**, **multi-currency** and **multi-zone** support
+- 🎯 Owned the full mobile lifecycle — UI/UX, architecture decisions, implementation, testing and release preparation
+- 📋 Coordinated project tracking and QA through **Azure DevOps** and worked directly with stakeholders to refine requirements
 
-`Flutter` `BLoC` `Clean Architecture` `Azure DevOps` `Multi-tenant` `SaaS` `Agile`
+`Flutter` `BLoC` `Clean Architecture` `Azure DevOps` `Multi-tenant` `SaaS`
+
+---
+
+## 🎓 Education & Languages
+
+- **B.Sc. in Computer Science** — Hashemite University *(2020 – 2024)*
+- 🗣️ Arabic (native) · English (professional working proficiency)
 
 ---
 
@@ -102,6 +124,7 @@ class Abdallah extends FlutterDeveloper {
 
 - ⚙️ Automates the full setup of `dev` / `UAT` / `prod` flavors on Android & iOS
 - 📦 Published on [pub.dev](https://pub.dev/packages/flutter_flavor_manager) — available to the entire Flutter community
+- 🧪 Built with Clean Architecture & SOLID — **76 unit tests**, with detection and merging of existing flavor configs
 - 🔧 Born from real CI/CD work at Futeric — solves a genuine developer pain point
 
 ---
@@ -155,6 +178,10 @@ class Abdallah extends FlutterDeveloper {
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter Web](https://img.shields.io/badge/Flutter_Web-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Platform Channels](https://img.shields.io/badge/Platform_Channels-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Deep Linking](https://img.shields.io/badge/Deep_Linking-6A1B9A?style=for-the-badge&logo=dart&logoColor=white)
 
 ### 🏛️ Architecture & State Management
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-43A047?style=for-the-badge&logo=dart&logoColor=white)
@@ -162,12 +189,17 @@ class Abdallah extends FlutterDeveloper {
 ![Riverpod](https://img.shields.io/badge/Riverpod-00BCD4?style=for-the-badge&logo=dart&logoColor=white)
 ![GetX](https://img.shields.io/badge/GetX-8A4FFF?style=for-the-badge&logo=dart&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-FF7043?style=for-the-badge&logo=dart&logoColor=white)
+![Cubit](https://img.shields.io/badge/Cubit-1E88E5?style=for-the-badge&logo=dart&logoColor=white)
+![Freezed](https://img.shields.io/badge/Freezed-0097A7?style=for-the-badge&logo=dart&logoColor=white)
 
 ### 🔥 Backend & Networking
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![REST API](https://img.shields.io/badge/REST_APIs-FF6F00?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Dio](https://img.shields.io/badge/Dio-0288D1?style=for-the-badge&logo=dart&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger_/_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Crashlytics](https://img.shields.io/badge/Crashlytics-FFA000?style=for-the-badge&logo=firebase&logoColor=white)
+![FCM](https://img.shields.io/badge/Cloud_Messaging-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 ### 🔐 Security & Auth
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
@@ -178,6 +210,7 @@ class Abdallah extends FlutterDeveloper {
 ### ⚙️ DevOps & Tools
 ![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
@@ -215,7 +248,7 @@ I'm expanding beyond mobile into modern web development:
 
 <div align="center">
 
-*"Clean code isn't written in one pass، it's refined, refactored, and respected."*
+*"Clean code isn't written in one pass, it's refined, refactored, and respected."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Abdallahabusnineh&color=02569B&style=for-the-badge&label=PROFILE+VIEWS)
 
